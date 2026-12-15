@@ -1,0 +1,18 @@
+[package]
+name = "ara695"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 695 Automações de Saúde — lembretes de remédio, água e movimento, locais e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara695"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara695"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
