@@ -1,0 +1,106 @@
+{
+  "lembretes": [
+    {
+      "nome": "Vitamina D",
+      "tipo": "remedio",
+      "detalhe": "1 cápsula (como você configurou)",
+      "horarios": [
+        "08:00"
+      ],
+      "dias": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "nome": "Remédio da pressão",
+      "tipo": "remedio",
+      "detalhe": "conforme sua receita",
+      "horarios": [
+        "08:00",
+        "20:00"
+      ],
+      "dias": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "nome": "Copo de água",
+      "tipo": "agua",
+      "detalhe": "250 ml",
+      "horarios": [
+        "09:00",
+        "11:00",
+        "15:00",
+        "17:00"
+      ],
+      "dias": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "nome": "Levantar e alongar",
+      "tipo": "movimento",
+      "detalhe": "5 minutos",
+      "horarios": [
+        "10:30",
+        "16:30"
+      ],
+      "dias": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "nome": "Caminhada leve",
+      "tipo": "movimento",
+      "detalhe": "20 minutos no seu ritmo",
+      "horarios": [
+        "18:00"
+      ],
+      "dias": [
+        2,
+        4,
+        6
+      ]
+    }
+  ],
+  "registros": [
+    {
+      "data": "2026-12-15",
+      "lembrete": "Vitamina D",
+      "horario": "08:00",
+      "feito": true
+    },
+    {
+      "data": "2026-12-15",
+      "lembrete": "Remédio da pressão",
+      "horario": "08:00",
+      "feito": true
+    },
+    {
+      "data": "2026-12-15",
+      "lembrete": "Copo de água",
+      "horario": "09:00",
+      "feito": false
+    }
+  ]
+}
