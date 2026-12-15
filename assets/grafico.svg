@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320">
+<rect width="640" height="320" fill="#eef4f2"/>
+<text x="32" y="44" font-family="Verdana,sans-serif" font-size="23" fill="#23403a">ARA 695 · adesão registrada (demo)</text>
+<text x="32" y="104" font-family="Verdana,sans-serif" font-size="16" fill="#23403a">Remédio</text>
+<rect x="170" y="84" width="380" height="28" rx="14" fill="#d8e4e0"/>
+<rect x="170" y="84" width="304" height="28" rx="14" fill="#c94f6d"/>
+<text x="562" y="104" font-family="Verdana,sans-serif" font-size="16" fill="#23403a">80% (4/5)</text>
+<text x="32" y="166" font-family="Verdana,sans-serif" font-size="16" fill="#23403a">Água</text>
+<rect x="170" y="146" width="380" height="28" rx="14" fill="#d8e4e0"/>
+<rect x="170" y="146" width="254" height="28" rx="14" fill="#2e7fb8"/>
+<text x="562" y="166" font-family="Verdana,sans-serif" font-size="16" fill="#23403a">67% (2/3)</text>
+<text x="32" y="228" font-family="Verdana,sans-serif" font-size="16" fill="#23403a">Movimento</text>
+<rect x="170" y="208" width="380" height="28" rx="14" fill="#d8e4e0"/>
+<rect x="170" y="208" width="380" height="28" rx="14" fill="#3e9c5f"/>
+<text x="562" y="228" font-family="Verdana,sans-serif" font-size="16" fill="#23403a">100% (1/1)</text>
+<text x="32" y="300" font-family="Verdana,sans-serif" font-size="13" fill="#5b7a72">referência fixa: 2026-12-15 · não substitui profissional de saúde</text>
+</svg>

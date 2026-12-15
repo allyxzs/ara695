@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+<rect width="240" height="240" rx="36" fill="#dcebe6"/>
+<rect x="14" y="66" width="212" height="104" rx="18" fill="#f4f8f7"/>
+<rect x="22" y="76" width="25" height="84" rx="9" fill="#f2b8c6"/><rect x="51" y="76" width="25" height="84" rx="9" fill="#f6d3a7"/><rect x="80" y="76" width="25" height="84" rx="9" fill="#f9ec9e"/><rect x="109" y="76" width="25" height="84" rx="9" fill="#bfe6cd"/><rect x="138" y="76" width="25" height="84" rx="9" fill="#a8d8ea"/><rect x="167" y="76" width="25" height="84" rx="9" fill="#c3b8ea"/><rect x="196" y="76" width="25" height="84" rx="9" fill="#f2b8d8"/>
+<rect x="58" y="98" width="34" height="15" rx="7" fill="#f6c3d0"/>
+<path d="M75 98h10a7 7 0 0 1 0 15H75z" fill="#c94f6d"/>
+<rect x="118" y="112" width="34" height="15" rx="7" fill="#bcdcf2"/>
+<path d="M135 112h10a7 7 0 0 1 0 15h-10z" fill="#2e7fb8"/>
+<text x="120" y="214" text-anchor="middle" font-family="Verdana,sans-serif" font-size="26" fill="#23403a">ARA 695</text>
+</svg>
